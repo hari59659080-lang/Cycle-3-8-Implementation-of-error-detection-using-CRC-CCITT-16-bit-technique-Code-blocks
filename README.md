@@ -1,4 +1,4 @@
-# 8 Implementation of error detection using CRC CCITT [16 bit] technique
+# 8. Implementation of error detection using CRC CCITT [16 bit] technique
 
 # CRC-16 Bit Error Detection 
 
